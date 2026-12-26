@@ -219,7 +219,16 @@ const LandingPage = () => {
 
                     {/* Bottom bar */}
                     <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3">
-                        <p className="text-xs text-gray-400">&copy; 2024 Nasholi Agriculture. All rights reserved.</p>
+                        <p className="text-xs text-gray-400">
+                            &copy; 2024 Nasholi Agriculture. All rights reserved. Built by{" "}
+                            <a
+                                href="https://www.orivonedge.com/"
+                                rel="noopener"
+                                className="text-gray-300 underline underline-offset-2 hover:text-white transition-colors"
+                            >
+                                Orivon Edge
+                            </a>
+                        </p>
                         <div className="flex gap-5">
                             <a href="#" className="text-xs text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
                             <a href="#" className="text-xs text-gray-400 hover:text-white transition-colors">Terms of Service</a>
