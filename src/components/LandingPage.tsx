@@ -217,6 +217,14 @@ const LandingPage = () => {
                         </div>
                     </div>
 
+                    <p className="text-xs text-gray-400 text-center mb-4">
+                        More from Orivon Edge:{" "}
+                        <a href="https://getcarcelerate.com" target="_blank" rel="noopener noreferrer" className="text-gray-300 underline underline-offset-2 hover:text-white transition-colors">CarCelerate</a>{" · "}
+                        <a href="https://dima.africa" target="_blank" rel="noopener noreferrer" className="text-gray-300 underline underline-offset-2 hover:text-white transition-colors">DIMA</a>{" · "}
+                        <a href="https://www.ndeputa.com" target="_blank" rel="noopener noreferrer" className="text-gray-300 underline underline-offset-2 hover:text-white transition-colors">Ndepụta</a>{" · "}
+                        <a href="https://www.orivonedge.com/projects" target="_blank" rel="noopener noreferrer" className="text-gray-300 underline underline-offset-2 hover:text-white transition-colors">All projects</a>
+                    </p>
+
                     {/* Bottom bar */}
                     <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3">
                         <p className="text-xs text-gray-400">
