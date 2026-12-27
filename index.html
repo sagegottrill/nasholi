@@ -30,10 +30,16 @@
       }
     }
   </script>
+  <style>
+    #boot-credit{padding:16px 20px;font-family:Inter,system-ui,sans-serif;font-size:12px;color:#9ca3af;text-align:center;background:#0b0f0e}
+    #boot-credit a{color:#f3f4f6;text-decoration:underline;text-underline-offset:2px}
+    #root:not(:empty) ~ #boot-credit{display:none}
+  </style>
 </head>
 
 <body>
   <div id="root"></div>
+  <footer id="boot-credit">Built by <a href="https://www.orivonedge.com/" rel="noopener">Orivon Edge</a></footer>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 
